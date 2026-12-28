@@ -22,8 +22,8 @@ def main():
     chains = [
         "abstract", "apechain", "arbitrum", "nova", "avalanche_c", "b3", "base",
         "berachain", "blast", "bnb", "bob", "boba", "celo", "corn", "degen",
-        "ethereum", "fantom", "flare", "gnosis", "goerli", "ink", "kaia", "lens", "linea",
-        "mantle", "mode", "opbnb", "optimism", "plume", "polygon", "zkevm", "ronin",
+        "ethereum", "fantom", "flare", "gnosis", "goerli", "hyperevm", "ink", "kaia", "lens", "linea",
+        "mantle", "mode", "opbnb", "optimism", "plume", "polygon", "zkevm", "robinhood", "ronin",
         "scroll", "sei", "shape", "sepolia", "sonic", "sophon", "unichain", "viction",
         "worldchain", "zksync", "zora"
     ]
