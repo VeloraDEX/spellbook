@@ -1,7 +1,7 @@
 {{ config(
 	    schema='paraswap',
         alias = 'trades',
-        post_hook='{{ expose_spells(\'["avalanche_c","fantom","arbitrum","bnb","ethereum","optimism","polygon","base"]\',
+        post_hook='{{ expose_spells(\'["avalanche_c","fantom","arbitrum","bnb","ethereum","optimism","polygon","base","hyperevm"]\',
                                 "project",
                                 "paraswap",
                                 \'["Henrystats","springzh"]\') }}'
@@ -19,6 +19,7 @@ ref('paraswap_avalanche_c_trades')
 ,ref('paraswap_base_trades')
 ,ref('paraswap_gnosis_trades')
 ,ref('paraswap_unichain_trades')
+,ref('paraswap_hyperevm_trades')
 ] %}
 
 
